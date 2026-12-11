@@ -9,127 +9,127 @@
       "path": "media/games/social/daily/box/3x3.jpg",
       "url": "https://raw.githubusercontent.com/Numstep/Numstep_public/main/media/games/social/daily/box/3x3.jpg",
       "media_type": "image/jpeg",
-      "bytes": 71520,
-      "sha256": "1dd3f1a74808cae810dcf02bc231436f3f330eb57a41bce3d70a947d37d26497"
+      "bytes": 69663,
+      "sha256": "f7ba78feba52f1432ac84f7232dff13c202bac4aa35af0fa345b146d2fee6543"
     },
     {
       "path": "media/games/social/daily/box/3x3.png",
       "url": "https://raw.githubusercontent.com/Numstep/Numstep_public/main/media/games/social/daily/box/3x3.png",
       "media_type": "image/png",
-      "bytes": 32266,
-      "sha256": "91083e3a14beed6b66dd85b330f92a2d6e196c67533d3540d10ac3dfa3448606"
+      "bytes": 31557,
+      "sha256": "56f4d3d4697e8551eaf6757530ed18dd0fb94c9c001ac49804dd6141d34f8f07"
     },
     {
       "path": "media/games/social/daily/classic/5x5.jpg",
       "url": "https://raw.githubusercontent.com/Numstep/Numstep_public/main/media/games/social/daily/classic/5x5.jpg",
       "media_type": "image/jpeg",
-      "bytes": 67725,
-      "sha256": "4982b665cb9ec7581758546d254b17bc65f64f6c243acdbcb8cc03af722ef238"
+      "bytes": 67124,
+      "sha256": "0be93c6fad9f1970d14b321a0856570ac5e618352ced24b2a46a901639fe3298"
     },
     {
       "path": "media/games/social/daily/classic/5x5.png",
       "url": "https://raw.githubusercontent.com/Numstep/Numstep_public/main/media/games/social/daily/classic/5x5.png",
       "media_type": "image/png",
-      "bytes": 31048,
-      "sha256": "a6034dd00691a1852ca71b42e811c0657ae544523e5b9375bf01b956afb6de74"
+      "bytes": 31013,
+      "sha256": "be83307f7c6554df02762632cce9de2718942cee592c870560f740f5db841f0a"
     },
     {
       "path": "media/games/social/daily/classic/7x7.jpg",
       "url": "https://raw.githubusercontent.com/Numstep/Numstep_public/main/media/games/social/daily/classic/7x7.jpg",
       "media_type": "image/jpeg",
-      "bytes": 74653,
-      "sha256": "956d22025b1cd5da2f7b6463594f3c81476410cb4a6e18b82cbbc8d85426e8b9"
+      "bytes": 74605,
+      "sha256": "df56d9cc057cbb2be6c4c23d3c1d7c18839f411def1ae60a93deec71cbcebdd8"
     },
     {
       "path": "media/games/social/daily/classic/7x7.png",
       "url": "https://raw.githubusercontent.com/Numstep/Numstep_public/main/media/games/social/daily/classic/7x7.png",
       "media_type": "image/png",
-      "bytes": 32486,
-      "sha256": "ecc4149f9860adaad6d02e266223ab6c4ae1ff265aadf23422464d44f3bce1be"
+      "bytes": 32449,
+      "sha256": "1a5d94d478c947a888aa328614701038c7934241bf6a7ea951e7cfd863ff54cb"
     },
     {
       "path": "media/games/social/daily/classic/9x9.jpg",
       "url": "https://raw.githubusercontent.com/Numstep/Numstep_public/main/media/games/social/daily/classic/9x9.jpg",
       "media_type": "image/jpeg",
-      "bytes": 81580,
-      "sha256": "19c0ccf2a53b561a662d9d2f9e02462730523f40af9531b3332e9d0d9928dd4c"
+      "bytes": 81620,
+      "sha256": "f3e3be9cf220d2e13b623249a3f99290219902e70d43dc73f888bd276df97644"
     },
     {
       "path": "media/games/social/daily/classic/9x9.png",
       "url": "https://raw.githubusercontent.com/Numstep/Numstep_public/main/media/games/social/daily/classic/9x9.png",
       "media_type": "image/png",
-      "bytes": 33525,
-      "sha256": "75bd8429c09207e36f1b9f46fe12cb6a61fb91e90ca5857808de3f85fab5ca25"
+      "bytes": 33449,
+      "sha256": "0dca145e387fc6729a7e6fbc338e5cadfba368d54ed91d6caf7f1de27567cfcc"
     },
     {
       "path": "media/games/social/daily/cube/3x3.jpg",
       "url": "https://raw.githubusercontent.com/Numstep/Numstep_public/main/media/games/social/daily/cube/3x3.jpg",
       "media_type": "image/jpeg",
-      "bytes": 61490,
-      "sha256": "bb543433f6d701df0c6c17cbbe693a3b0d41e0aec9718ac2d9ddbdc481b81b92"
+      "bytes": 61294,
+      "sha256": "c3d508b547c11943ea501245b5c408841e3263cd1a2de13b0dbb677e08ad77d8"
     },
     {
       "path": "media/games/social/daily/cube/3x3.png",
       "url": "https://raw.githubusercontent.com/Numstep/Numstep_public/main/media/games/social/daily/cube/3x3.png",
       "media_type": "image/png",
-      "bytes": 29464,
-      "sha256": "27320182180f60c36326dc95677022be27b2e8121e5efb0c43d33b861bb60075"
+      "bytes": 29391,
+      "sha256": "3a63c774be823aa89002e4437b90117714c7e968a494f2996cc758e6482c56e3"
     },
     {
       "path": "media/games/social/daily/hypercube/3x3.jpg",
       "url": "https://raw.githubusercontent.com/Numstep/Numstep_public/main/media/games/social/daily/hypercube/3x3.jpg",
       "media_type": "image/jpeg",
-      "bytes": 84979,
-      "sha256": "0bce47809a9072cea0b59c54b2c31ce6a49ee9e6a0eb4f938418ed0073eb1365"
+      "bytes": 84808,
+      "sha256": "51489633d5e92f993f58d6bd28ab30abaaf474d1a9ebb5c2599ee6047b725c89"
     },
     {
       "path": "media/games/social/daily/hypercube/3x3.png",
       "url": "https://raw.githubusercontent.com/Numstep/Numstep_public/main/media/games/social/daily/hypercube/3x3.png",
       "media_type": "image/png",
-      "bytes": 32742,
-      "sha256": "fb731b1b740e1f33624b361eeb4e4d8a6ba56275aa9e632dfd6abc71ca2d0609"
+      "bytes": 32615,
+      "sha256": "da605b46f1b5ff2b7e501a9561849b51fd640cf7f547ea7adb59620a28c6be21"
     },
     {
       "path": "media/games/social/daily/torus/5x5.jpg",
       "url": "https://raw.githubusercontent.com/Numstep/Numstep_public/main/media/games/social/daily/torus/5x5.jpg",
       "media_type": "image/jpeg",
-      "bytes": 65566,
-      "sha256": "61feda670dfd56256c90be205cc25f423eaa9eeb7b1e0fb421453ce5b768f01b"
+      "bytes": 65034,
+      "sha256": "7ccc5fb976a1d50a71d34ca452bb27c6069595f756f134d4cd3c8bfed5647995"
     },
     {
       "path": "media/games/social/daily/torus/5x5.png",
       "url": "https://raw.githubusercontent.com/Numstep/Numstep_public/main/media/games/social/daily/torus/5x5.png",
       "media_type": "image/png",
-      "bytes": 30677,
-      "sha256": "e0c12e801fa31a313f616597fc6e41f04f9fa4db446ff72c20a87829ac1c5573"
+      "bytes": 30620,
+      "sha256": "8cb08d4ccb52a8f15453e7d6ad7e41cd42fc5963dd12c2306ce793be712ca194"
     },
     {
       "path": "media/games/social/daily/torus/7x7.jpg",
       "url": "https://raw.githubusercontent.com/Numstep/Numstep_public/main/media/games/social/daily/torus/7x7.jpg",
       "media_type": "image/jpeg",
-      "bytes": 73532,
-      "sha256": "2bd63cfeeb6d4d7e89c176e38674b505822fcfd473cbab1fe6526ee44ea3998e"
+      "bytes": 73110,
+      "sha256": "a92e6dcaa93f8cbb6255b7d22da8afbb88aee9eb020d6542a5ea4e1613c3cf74"
     },
     {
       "path": "media/games/social/daily/torus/7x7.png",
       "url": "https://raw.githubusercontent.com/Numstep/Numstep_public/main/media/games/social/daily/torus/7x7.png",
       "media_type": "image/png",
-      "bytes": 32140,
-      "sha256": "85786ef8be37205cc75954995913263d4b5886381fe219ede53fe5fe760fc139"
+      "bytes": 32081,
+      "sha256": "390a04cd57d4cfdae275ce71c3d3e58038387bfec3a7c9b5e1e43b28154f60a9"
     },
     {
       "path": "media/games/social/daily/torus/9x9.jpg",
       "url": "https://raw.githubusercontent.com/Numstep/Numstep_public/main/media/games/social/daily/torus/9x9.jpg",
       "media_type": "image/jpeg",
-      "bytes": 81806,
-      "sha256": "d55b70d873f359e2a97b7431206f013e45c1f8086cc2622b86f3b04cb5880bc7"
+      "bytes": 81809,
+      "sha256": "de8cdade49f01a6351a638a2dabfc86ccc9756d55797c205d1768fd89f6f2067"
     },
     {
       "path": "media/games/social/daily/torus/9x9.png",
       "url": "https://raw.githubusercontent.com/Numstep/Numstep_public/main/media/games/social/daily/torus/9x9.png",
       "media_type": "image/png",
-      "bytes": 33902,
-      "sha256": "dfceef882152c52b2ce1cad059cf0673a7571a23326036ac40cfd8d47e3d2742"
+      "bytes": 33792,
+      "sha256": "f29f5c018325fec4666c4c0831729f6595abe646d72579dcae1b8cd595ed96a4"
     },
     {
       "path": "media/games/social/instagram/library/box_3x3_2026-09-09_solution.gif",
