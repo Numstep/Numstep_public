@@ -9,8 +9,8 @@
       "path": "media/games/social/daily/box/3x3.jpg",
       "url": "https://raw.githubusercontent.com/Numstep/Numstep_public/main/media/games/social/daily/box/3x3.jpg",
       "media_type": "image/jpeg",
-      "bytes": 70157,
-      "sha256": "29698cdd6623dcc653396fd0f848128a79903cd21d2dcee92d868007deeff7ac"
+      "bytes": 71225,
+      "sha256": "245b72f62c06d2d67970d8a50ae2be590b84e2348601d3d80db4232007bc6c22"
     },
     {
       "path": "media/games/social/daily/box/3x3.png",
@@ -23,8 +23,8 @@
       "path": "media/games/social/daily/classic/5x5.jpg",
       "url": "https://raw.githubusercontent.com/Numstep/Numstep_public/main/media/games/social/daily/classic/5x5.jpg",
       "media_type": "image/jpeg",
-      "bytes": 66931,
-      "sha256": "3c68ba8b9b3fc783115cd5ecaa7792f64132d01bcccc5582039f8eb0763c0731"
+      "bytes": 67235,
+      "sha256": "727eb61d32ac5cb1c292b1d2c2b3a3f51a4e0dc2d8121f0341e3513b43d146e5"
     },
     {
       "path": "media/games/social/daily/classic/5x5.png",
@@ -37,8 +37,8 @@
       "path": "media/games/social/daily/classic/7x7.jpg",
       "url": "https://raw.githubusercontent.com/Numstep/Numstep_public/main/media/games/social/daily/classic/7x7.jpg",
       "media_type": "image/jpeg",
-      "bytes": 74831,
-      "sha256": "b1f96f0b6b2e5a8df140052a962ca003de5b988f5165d2e3ce18dfe30451f498"
+      "bytes": 75134,
+      "sha256": "a78b8ce241d27f59a9fd09837117fa4a2de68de0682bf67f11f02ec160254d24"
     },
     {
       "path": "media/games/social/daily/classic/7x7.png",
@@ -51,8 +51,8 @@
       "path": "media/games/social/daily/classic/9x9.jpg",
       "url": "https://raw.githubusercontent.com/Numstep/Numstep_public/main/media/games/social/daily/classic/9x9.jpg",
       "media_type": "image/jpeg",
-      "bytes": 83621,
-      "sha256": "67f810bf50f1df0b679bd13349e84125544988bccfefe66a8390baccbc10961a"
+      "bytes": 82744,
+      "sha256": "09db46c1847961b84c0a74816f902c8b13e3b2c79e1efc2795581d3c6301371b"
     },
     {
       "path": "media/games/social/daily/classic/9x9.png",
@@ -65,8 +65,8 @@
       "path": "media/games/social/daily/cube/3x3.jpg",
       "url": "https://raw.githubusercontent.com/Numstep/Numstep_public/main/media/games/social/daily/cube/3x3.jpg",
       "media_type": "image/jpeg",
-      "bytes": 61840,
-      "sha256": "60f4f7c94f66444867b3011eb0f5169e4a9051aac449f82540a02335b4d3b4d3"
+      "bytes": 62179,
+      "sha256": "cdf1ffdfec82fb708174928147574caa992691d60552d27e5eeada2bf8a8c188"
     },
     {
       "path": "media/games/social/daily/cube/3x3.png",
@@ -79,8 +79,8 @@
       "path": "media/games/social/daily/hypercube/3x3.jpg",
       "url": "https://raw.githubusercontent.com/Numstep/Numstep_public/main/media/games/social/daily/hypercube/3x3.jpg",
       "media_type": "image/jpeg",
-      "bytes": 84717,
-      "sha256": "4faf82beab17b26e5807b13bf74f2fe06b0207df511a3b97a4093b79b27bb60e"
+      "bytes": 84725,
+      "sha256": "49e07645b86dd3dd64c2dbcdb6ab5a0b8c29fc4f600b40a131931c04e9ab5fe3"
     },
     {
       "path": "media/games/social/daily/hypercube/3x3.png",
@@ -93,8 +93,8 @@
       "path": "media/games/social/daily/torus/5x5.jpg",
       "url": "https://raw.githubusercontent.com/Numstep/Numstep_public/main/media/games/social/daily/torus/5x5.jpg",
       "media_type": "image/jpeg",
-      "bytes": 65542,
-      "sha256": "05e8ac9ac4c2b7b31947fc26c5d1399221c606d94ec16646cbfc030671118a4e"
+      "bytes": 65362,
+      "sha256": "6fadd1e5f2d58718916ed7f1d95e381a58169c688c81a79efe85b38fa4339611"
     },
     {
       "path": "media/games/social/daily/torus/5x5.png",
@@ -107,8 +107,8 @@
       "path": "media/games/social/daily/torus/7x7.jpg",
       "url": "https://raw.githubusercontent.com/Numstep/Numstep_public/main/media/games/social/daily/torus/7x7.jpg",
       "media_type": "image/jpeg",
-      "bytes": 73403,
-      "sha256": "ee72a9083b2dc810a501b2a76cd285d0c8474edebf02abc9ed0c6535774963a6"
+      "bytes": 73314,
+      "sha256": "acb06f4a45587af75cfd8ce1c99de97172b3def2ff985015e4efae3b40464074"
     },
     {
       "path": "media/games/social/daily/torus/7x7.png",
@@ -121,8 +121,8 @@
       "path": "media/games/social/daily/torus/9x9.jpg",
       "url": "https://raw.githubusercontent.com/Numstep/Numstep_public/main/media/games/social/daily/torus/9x9.jpg",
       "media_type": "image/jpeg",
-      "bytes": 81199,
-      "sha256": "e645534a70be421996bd87e40679c3e1746396e50c87b76cef094459af6cad85"
+      "bytes": 82266,
+      "sha256": "fc7591defa498df6b9634d7904e434ac7fef09d5034fbea3465d8e21cd1a6506"
     },
     {
       "path": "media/games/social/daily/torus/9x9.png",
