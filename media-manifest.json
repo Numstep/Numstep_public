@@ -3,7 +3,7 @@
   "repository": "Numstep/Numstep_public",
   "branch": "main",
   "base_url": "https://raw.githubusercontent.com/Numstep/Numstep_public/main",
-  "asset_count": 528,
+  "asset_count": 530,
   "assets": [
     {
       "path": "media/games/social/daily/box/3x3.jpg",
@@ -380,8 +380,8 @@
       "path": "media/games/social/instagram/library/box_3x3_2026-10-01_solution.gif",
       "url": "https://raw.githubusercontent.com/Numstep/Numstep_public/main/media/games/social/instagram/library/box_3x3_2026-10-01_solution.gif",
       "media_type": "image/gif",
-      "bytes": 1483658,
-      "sha256": "1435f1a5e3ee439209b098b575e86ab8f7a9474415c28873bf2d0082a03e3881"
+      "bytes": 1484197,
+      "sha256": "33751fd14cc896f3a83781b60566fb540e618cc69a1ccd94ba3ec809523a8459"
     },
     {
       "path": "media/games/social/instagram/library/box_3x3_2026-10-01_solution.mp4",
@@ -737,8 +737,8 @@
       "path": "media/games/social/instagram/library/classic_5x5_2026-09-19_solution.gif",
       "url": "https://raw.githubusercontent.com/Numstep/Numstep_public/main/media/games/social/instagram/library/classic_5x5_2026-09-19_solution.gif",
       "media_type": "image/gif",
-      "bytes": 1516124,
-      "sha256": "ffb97c90236059f22a013ff74a550f2ba2ff8ca04fe9038089d52e60e8b1675a"
+      "bytes": 1362419,
+      "sha256": "88d9302c1672c683dd0126bedda1b06560a2a17bc5d505b5b818dd2da7945cb3"
     },
     {
       "path": "media/games/social/instagram/library/classic_5x5_2026-09-19_solution.mp4",
@@ -1644,6 +1644,13 @@
       "sha256": "3cefb9f9f466aede5bca6833920df33b95b4d928169cd2366add89f5efb1f679"
     },
     {
+      "path": "media/games/social/instagram/library/classic_7x7_2026-12-05_solution.gif",
+      "url": "https://raw.githubusercontent.com/Numstep/Numstep_public/main/media/games/social/instagram/library/classic_7x7_2026-12-05_solution.gif",
+      "media_type": "image/gif",
+      "bytes": 2172912,
+      "sha256": "1059a920bf0e0033e2f008915df8d3ebb74b05b71381fedc8f3ce5852b79df08"
+    },
+    {
       "path": "media/games/social/instagram/library/classic_9x9_2026-09-09_solution.gif",
       "url": "https://raw.githubusercontent.com/Numstep/Numstep_public/main/media/games/social/instagram/library/classic_9x9_2026-09-09_solution.gif",
       "media_type": "image/gif",
@@ -2060,8 +2067,8 @@
       "path": "media/games/social/instagram/library/classic_9x9_2026-11-04_solution.gif",
       "url": "https://raw.githubusercontent.com/Numstep/Numstep_public/main/media/games/social/instagram/library/classic_9x9_2026-11-04_solution.gif",
       "media_type": "image/gif",
-      "bytes": 3748262,
-      "sha256": "5ced97510c60a07193d85bffb1bfedbf1ca06ecbd4c389b6c6b520aef322355b"
+      "bytes": 3747235,
+      "sha256": "c18cffe84972eca6fbe0d72304ae62f393e9cf1086c0bc6b36abd646e72ecb94"
     },
     {
       "path": "media/games/social/instagram/library/classic_9x9_2026-11-04_solution.mp4",
@@ -2151,8 +2158,8 @@
       "path": "media/games/social/instagram/library/cube_3x3_2026-10-22_solution.gif",
       "url": "https://raw.githubusercontent.com/Numstep/Numstep_public/main/media/games/social/instagram/library/cube_3x3_2026-10-22_solution.gif",
       "media_type": "image/gif",
-      "bytes": 1344000,
-      "sha256": "a17004936d463c34d663c5b56370ef01fe4a92406d3eff09d615bb52bafc055c"
+      "bytes": 1344003,
+      "sha256": "b89c9a37c8fe034b28baefeeb81dada2e48c5e03d0de0d764839372553c3fd0c"
     },
     {
       "path": "media/games/social/instagram/library/cube_3x3_2026-10-22_solution.mp4",
@@ -2645,6 +2652,13 @@
       "sha256": "36d4dc6e016c022ef1b61ddac5e3b7c8a0ae0811118d3b33e2a2e3611a56ea3e"
     },
     {
+      "path": "media/games/social/instagram/library/torus_5x5_2026-11-13_solution.gif",
+      "url": "https://raw.githubusercontent.com/Numstep/Numstep_public/main/media/games/social/instagram/library/torus_5x5_2026-11-13_solution.gif",
+      "media_type": "image/gif",
+      "bytes": 1275880,
+      "sha256": "66f8759c5bf234c53a51600e8af7b7f30b3c716cf7b7ccdc155e2171a344b635"
+    },
+    {
       "path": "media/games/social/instagram/library/torus_5x5_2026-11-23_solution.gif",
       "url": "https://raw.githubusercontent.com/Numstep/Numstep_public/main/media/games/social/instagram/library/torus_5x5_2026-11-23_solution.gif",
       "media_type": "image/gif",
@@ -2774,8 +2788,8 @@
       "path": "media/games/social/instagram/library/torus_7x7_2026-09-16_solution.gif",
       "url": "https://raw.githubusercontent.com/Numstep/Numstep_public/main/media/games/social/instagram/library/torus_7x7_2026-09-16_solution.gif",
       "media_type": "image/gif",
-      "bytes": 2303338,
-      "sha256": "395de42fa514582825b7098f02be0a57c5311ba1e1244b33d0fff04b2197835b"
+      "bytes": 2301984,
+      "sha256": "09f567a8b41ccd269276f012c4afd97c9d86c7e5a7af74a7b22ce4156975923a"
     },
     {
       "path": "media/games/social/instagram/library/torus_7x7_2026-09-16_solution.mp4",
@@ -3537,8 +3551,8 @@
       "path": "media/games/social/instagram/library/torus_9x9_2026-10-16_solution.gif",
       "url": "https://raw.githubusercontent.com/Numstep/Numstep_public/main/media/games/social/instagram/library/torus_9x9_2026-10-16_solution.gif",
       "media_type": "image/gif",
-      "bytes": 3617117,
-      "sha256": "7b05a04280543779a3ae58ec7d45ef95eb39141e9e51e0024ed6c3a54aee2ecd"
+      "bytes": 3616482,
+      "sha256": "a54e02d79bfe95d1f55d4c7ef5a74f55ea7e98d581fafb707ee5864b2a0bbddb"
     },
     {
       "path": "media/games/social/instagram/library/torus_9x9_2026-10-17_solution.gif",
