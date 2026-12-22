@@ -3,7 +3,7 @@
   "repository": "Numstep/Numstep_public",
   "branch": "main",
   "base_url": "https://raw.githubusercontent.com/Numstep/Numstep_public/main",
-  "asset_count": 564,
+  "asset_count": 565,
   "assets": [
     {
       "path": "media/games/social/daily/box/3x3.jpg",
@@ -2846,6 +2846,13 @@
       "media_type": "image/gif",
       "bytes": 1264331,
       "sha256": "7b3fcffb8ea9f9dced6e91a2679ba419eebc22b220646bb65875bab3f5640b37"
+    },
+    {
+      "path": "media/games/social/instagram/library/torus_5x5_2026-11-29_solution.mp4",
+      "url": "https://raw.githubusercontent.com/Numstep/Numstep_public/main/media/games/social/instagram/library/torus_5x5_2026-11-29_solution.mp4",
+      "media_type": "video/mp4",
+      "bytes": 166459,
+      "sha256": "93dd2676126a6938ca22cf834a7517bde643f1e739f27959c75bc00b3025be7e"
     },
     {
       "path": "media/games/social/instagram/library/torus_5x5_2026-11-30_solution.gif",
